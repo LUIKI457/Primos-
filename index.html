@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101411"><meta name="description" content="Central de downloads do Caos Tropical.">
+<title>Caos Tropical Updates</title><link rel="manifest" href="./manifest.json"><link rel="icon" href="./assets/icon.svg"><link rel="stylesheet" href="./style.css">
+</head><body>
+<header><a class="brand" href="./"><img src="./assets/icon.svg" alt=""> <span>CAOS TROPICAL <b>UPDATES</b></span></a><button id="install" hidden>Instalar app</button></header>
+<main><section class="hero"><small>CENTRAL DE ARQUIVOS</small><h1>Atualizações e downloads.</h1><p>Todos os ZIPs publicados neste repositório, sem precisar renomear ou cadastrar cada arquivo.</p><button id="refresh">Atualizar lista</button></section>
+<div class="status"><span id="status">Buscando arquivos no GitHub…</span><span id="updated"></span></div>
+<section class="tools"><div><h2>Arquivos disponíveis</h2><p id="count">Carregando…</p></div><input id="search" type="search" placeholder="Buscar ZIP…"></section>
+<section id="list" class="grid"><p class="empty">Carregando arquivos…</p></section>
+<section id="local" hidden><h2 id="localName">Análise local</h2><div id="localInfo"></div></section>
+<footer>Caos Tropical Updates · downloads públicos</footer></main>
+<script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script><script src="./app.js"></script></body></html>
